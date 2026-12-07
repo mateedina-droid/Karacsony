@@ -1,0 +1,57 @@
+body{
+    background-image: url("karacsony.png");
+    background-repeat: no-repeat;
+    top: 20%;
+    background-position: 0px;
+    background-size: cover;
+
+}
+.container0{
+    position: fixed;
+    top: 500px;
+}
+h1{
+    color: brown;
+}
+p{
+    letter-spacing: 1px;
+
+    font-size: 17px;
+}
+.btn{
+    width: 150px;
+    height: 30px;
+    border-radius: 10px;
+    color: brown;
+    margin-left: 100px;
+}
+#label{
+    color: rgb(8, 98, 33);
+    font-size: 30px;
+    margin: 20px;
+    padding-left: 120px;
+    font-weight: bold;
+}
+#label1{
+    color: rgb(225, 20, 20);
+    font-size: 30px;
+    position: absolute;
+    top: 69%;
+    margin: 20px;
+    padding-left: 1120px;
+    font-weight: bold;
+}
+.btn1{
+    width: 150px;
+    padding: 10px;
+    position: absolute;
+    top: 85%;
+    height: 30px;
+    border-radius: 10px;
+    color: rgb(1, 156, 34);
+    margin-left: 1100px;
+}
+.kar{
+    background-color: antiquewhite;
+    padding: 20px;
+}
